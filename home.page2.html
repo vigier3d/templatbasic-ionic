@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Meu App</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <!-- Container central -->
+  <div class="login-box">
+
+    <h2>Login</h2>
+
+    <!-- Campo usuário -->
+    <ion-item>
+      <ion-label position="floating">Usuário</ion-label>
+      <ion-input [(ngModel)]="usuario"></ion-input>
+    </ion-item>
+
+    <!-- Campo senha -->
+    <ion-item>
+      <ion-label position="floating">Senha</ion-label>
+      <ion-input [(ngModel)]="senha" type="password"></ion-input>
+    </ion-item>
+
+    <!-- Botão -->
+    <ion-button expand="block" (click)="validarLogin()">
+      Entrar
+    </ion-button>
+
+    <!-- Mensagem -->
+    <p class="erro" *ngIf="mensagem">{{ mensagem }}</p>
+
+  </div>
+
+</ion-content>
